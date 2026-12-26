@@ -43,3 +43,9 @@ yarn-error.log*
 
 # OS metadata
 .DS_Store
+
+# Independent deployment
+/independent/node_modules/
+/independent/dist/
+/supabase/.temp/
+/supabase/.branches/
